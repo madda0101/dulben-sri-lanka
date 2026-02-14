@@ -1,0 +1,7 @@
+{
+  "name": "Dulben Sri Lanka POS",
+  "description": "Professional retail management system for Dulben Sri Lanka spice shop with inventory controls and comprehensive sales reporting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
